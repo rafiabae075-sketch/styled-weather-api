@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="/index.js" defer></script>
+</head>
+<body>
+    <center>
+<fieldset>
+    <form onsubmit="getWeather(); return false;">
+        <h1>Weather api</h1>
+<input 
+type="text"
+class="city"
+name="cityName"
+id="cityName"
+placeholder="Enter city Name "
+/>
+<br>
+<br>
+
+<button class="btn" type="submit">Check</button>
+</form>
+<br>
+<br>
+
+<div id="weather"></div>
+</fieldset>
+</center>
+</body>
+</html>

@@ -1,0 +1,51 @@
+body{
+    background-color:pink;
+   text-align : center;
+
+    justify-content: center;
+    margin-top: 200px;
+    
+}
+.city{
+    background-color: rgba(208, 212, 218, 0.728);
+    border: 2px solid black;
+    
+ height: 10px;
+ align-items: center;
+ padding: 10px;
+ 
+  
+    
+    
+}
+.btn{
+    background-color: rgba(208, 212, 218, 0.728);
+    border: 2px solid black  ;
+    /* margin-top: 10px;
+    margin-left: 30px; */
+    height: 30px;
+    width: 70px;
+    font-weight: bold;
+    border-radius: 2px;
+   
+    
+}
+
+fieldset{
+width: 400px;
+height: 300px;
+/* margin-left: 500px; */
+background: white;
+
+}
+
+
+ #weather {
+      margin-top:10px;
+      font-size: 25px;
+      color: rgb(182, 222, 5);
+      font-weight: 30px;
+      
+    
+
+    }
